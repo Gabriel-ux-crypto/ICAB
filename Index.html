@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto de Cuidado del Agua y Basura</title>
+    <link rel="Index icon" href="LOGO.jpeg" type= "jpeg">
+    <link rel="stylesheet" href="estilo1.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+    <img src="LOGO.jpeg" alt="Logo">
+    <span class="tooltip">¡Tócame!</span>
+</div>
+
+        <nav>
+            <ul>
+                <li>Inicio</li>
+                <li>Funciones</li>
+                <li>Información</li>
+                <li><a href="CONTACTOS.html">Contactos</a></li>
+                <li>Servicios</li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="cards">
+
+    <div class="card">
+        <h2>Misión</h2>
+        <p>La misión de nuestro proyecto trata de desarrollar un sistema informático 
+            el cual debe ser accesible y eficiente ya que permite a los ciudadanos 
+            reportar fugas de agua y acumulación de basura, facilitando atención oportuna 
+            de problemáticas para contribuir el bienestar social y cuidado del medio ambiente.</p>
+    </div>
+
+    <div class="card">
+        <h2>Visión</h2>
+        <p>Ser una herramienta que mejora la comunicación entre ciudadanos
+             y autoridades promoviendo la construcción de espacios mas limpios 
+             responsables y sostenibles con recursos naturales.</p>
+    </div>
+
+    <div class="card">
+        <h2>Objetivo</h2>
+        <p>El objetivo es implementar un sistema de reporte de fugas y basura 
+            permitiendo gestionar dando seguimiento de incidencias reportadas 
+            para mejorar la atención de servicios públicos reduciendo su impacto
+             ambiental y social haciendo factible el registro de fugas e incidencias mediante la plataforma digital.</p>
+    </div>
+
+</div>
+
+
+
+    <script>
+const logo = document.querySelector('.logo');
+const tooltip = document.querySelector('.tooltip');
+
+logo.addEventListener('click', () => {
+    tooltip.textContent = '¡Gracias!';
+    
+    setTimeout(() => {
+        tooltip.textContent = '¡Tócame!';
+    }, 2000);
+});
+</script>
+
+</body>
+</html>
